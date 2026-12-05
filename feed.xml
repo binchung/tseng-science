@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>秉淳的科普時間</title>
+    <description>科普文章精選，翻成中文，用台灣口音唸給你聽。</description>
+    <link>https://binchung.github.io/tseng-science/</link>
+    <language>zh-tw</language>
+    <itunes:author>秉淳</itunes:author>
+    <itunes:image href="https://binchung.github.io/tseng-science/artwork.jpg" />
+    <itunes:category text="Science" />
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>航海家一號如何成為第一艘抵達「一光日」之外的太空船</title>
+      <description>伊森・席格談航海家一號：人類第一艘飛出一光日之外的太空船。</description>
+      <pubDate>Sat, 05 Dec 2026 22:47:58 +0800</pubDate>
+      <guid isPermaLink="false">science-2026-12-05-siegel-voyager-1</guid>
+      <enclosure url="https://binchung.github.io/tseng-science/episodes/2026-12-05-siegel-voyager-1.mp3" length="6233328" type="audio/mpeg" />
+      <itunes:duration>1039</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>AI 反彈需要一個計畫</title>
+      <description>凱西・紐頓談 AI 反彈：民主黨贏了選舉，但監管 AI 需要一個計畫。</description>
+      <pubDate>Sat, 05 Dec 2026 22:47:58 +0800</pubDate>
+      <guid isPermaLink="false">science-2026-12-05-newton-2026-11-06</guid>
+      <enclosure url="https://binchung.github.io/tseng-science/episodes/2026-12-05-newton-2026-11-06.mp3" length="4949568" type="audio/mpeg" />
+      <itunes:duration>825</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>酸種麵包真的比全麥麵包更健康嗎？</title>
+      <description>班・瓊斯談酸種麵包：健康名聲跑得比證據快。</description>
+      <pubDate>Sat, 05 Dec 2026 22:47:58 +0800</pubDate>
+      <guid isPermaLink="false">science-2026-12-05-jones-2026-11-28</guid>
+      <enclosure url="https://binchung.github.io/tseng-science/episodes/2026-12-05-jones-2026-11-28.mp3" length="6804000" type="audio/mpeg" />
+      <itunes:duration>1134</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>最環保的吃魚方式是什麼？別想了，根本沒有</title>
+      <description>喬治・蒙比奧談吃魚：最環保的吃魚方式，根本不存在。</description>
+      <pubDate>Sat, 05 Dec 2026 22:47:58 +0800</pubDate>
+      <guid isPermaLink="false">science-2026-12-05-monbiot-2026-11-25</guid>
+      <enclosure url="https://binchung.github.io/tseng-science/episodes/2026-12-05-monbiot-2026-11-25.mp3" length="2704176" type="audio/mpeg" />
+      <itunes:duration>451</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
