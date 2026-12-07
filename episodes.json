@@ -1,0 +1,68 @@
+[
+  {
+    "date": "2026-12-07",
+    "description": "保羅·薩特談循環宇宙：托爾曼的永恆宇宙為什麼被熵打敗，暴脹又如何以尷尬的姿態稱王四十年。",
+    "duration": 656,
+    "file": "episodes/2026-12-07-sutter-cyclic-universe.mp3",
+    "guid": "science-2026-12-07-sutter-cyclic-universe",
+    "source_url": "https://test.universetoday.com/articles/why-cant-the-universe-be-cyclic-part-1-the-lure-of-the-eternal-universe",
+    "title": "為什麼宇宙不能循環？永恆宇宙的誘惑與暴脹的尷尬勝利",
+    "writer": "Paul Sutter（保羅·薩特）",
+    "pubDate": "Mon, 07 Dec 2026 19:30:08 +0800"
+  },
+  {
+    "date": "2026-12-06",
+    "description": "尼爾·德葛拉司·泰森談奧伯斯悖論：為什麼夜空是黑的？舊的靜止宇宙模型，被哈伯的膨脹宇宙觀測推翻了。",
+    "duration": 348,
+    "file": "episodes/2026-12-06-startalk-olbers-paradox.mp3",
+    "guid": "science-2026-12-06-startalk-olbers-paradox",
+    "source_url": "https://startalkmedia.com/show/olbers-paradox-molecules-spaghettification-tytyk/",
+    "title": "為什麼夜空是黑的？奧伯斯悖論",
+    "writer": "Neil deGrasse Tyson（StarTalk 節選）",
+    "pubDate": "Sun, 06 Dec 2026 00:04:06 +0800"
+  },
+  {
+    "date": "2026-12-05",
+    "description": "伊森・席格談航海家一號：人類第一艘飛出一光日之外的太空船。",
+    "duration": 1039,
+    "file": "episodes/2026-12-05-siegel-voyager-1.mp3",
+    "guid": "science-2026-12-05-siegel-voyager-1",
+    "source_url": "https://bigthink.com/starts-with-a-bang/voyager-1-one-light-day/",
+    "title": "航海家一號如何成為第一艘抵達「一光日」之外的太空船",
+    "writer": "Ethan Siegel",
+    "pubDate": "Sat, 05 Dec 2026 22:47:58 +0800"
+  },
+  {
+    "date": "2026-12-05",
+    "description": "凱西・紐頓談 AI 反彈：民主黨贏了選舉，但監管 AI 需要一個計畫。",
+    "duration": 825,
+    "file": "episodes/2026-12-05-newton-2026-11-06.mp3",
+    "guid": "science-2026-12-05-newton-2026-11-06",
+    "source_url": "https://www.platformer.news/thursday-newsletter-7/",
+    "title": "AI 反彈需要一個計畫",
+    "writer": "Casey Newton",
+    "pubDate": "Sat, 05 Dec 2026 22:47:58 +0800"
+  },
+  {
+    "date": "2026-12-05",
+    "description": "班・瓊斯談酸種麵包：健康名聲跑得比證據快。",
+    "duration": 1134,
+    "file": "episodes/2026-12-05-jones-2026-11-28.mp3",
+    "guid": "science-2026-12-05-jones-2026-11-28",
+    "source_url": "https://newsletter.onehealthtweakaweek.com/p/is-sourdough-bread-really-healthier-0dd",
+    "title": "酸種麵包真的比全麥麵包更健康嗎？",
+    "writer": "Ben Jones",
+    "pubDate": "Sat, 05 Dec 2026 22:47:58 +0800"
+  },
+  {
+    "date": "2026-12-05",
+    "description": "喬治・蒙比奧談吃魚：最環保的吃魚方式，根本不存在。",
+    "duration": 451,
+    "file": "episodes/2026-12-05-monbiot-2026-11-25.mp3",
+    "guid": "science-2026-12-05-monbiot-2026-11-25",
+    "source_url": "https://www.theguardian.com/commentisfree/2026/nov/25/sustainable-fishing-conservation-charities-ecosystems-health",
+    "title": "最環保的吃魚方式是什麼？別想了，根本沒有",
+    "writer": "George Monbiot",
+    "pubDate": "Sat, 05 Dec 2026 22:47:58 +0800"
+  }
+]
