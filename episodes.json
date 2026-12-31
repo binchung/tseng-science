@@ -1,14 +1,25 @@
 [
   {
+    "date": "2026-12-31",
+    "description": "凱蒂·麥克談彎曲的時空：1919年日全食量到星光被太陽偏折，證實廣義相對論，重力透鏡後來成了宇宙自己打造的望遠鏡，2022年靠它看見光走了將近130億年的單獨恆星埃蘭迪爾，微透鏡也已找到超過200顆系外行星；銀河中心約400萬個太陽重的人馬座A星看似怪獸，但黑洞在遠處的重力跟同質量的普通恆星幾乎一樣，吸不走我們。仙女座相撞一段附上最新資料不確定的近況註記。",
+    "duration": 594,
+    "file": "episodes/2026-12-31-mack-eclipse-lensing-sagittarius-a.mp3",
+    "guid": "science-2026-12-31-mack-eclipse-lensing-sagittarius-a",
+    "pubDate": "Thu, 31 Dec 2026 19:34:41 +0800",
+    "source_url": "https://www.sciencefocus.com/comment/solar-eclipse-deeper-into-universe",
+    "title": "日食讓星光歪掉，黑洞卻吸不走我們：凱蒂·麥克談彎曲的時空，與銀河中心的人馬座A星",
+    "writer": "Katie Mack（凱蒂·麥克）"
+  },
+  {
     "date": "2026-12-30",
     "description": "菲爾·普萊特更新他寫過的四個故事，個個被新資料翻盤：銀河系與仙女座相撞的預測從不到四十億年、修到四十六億年、再到一半一半機率；二零二六年十二月八日蓋亞新資料說仙女座橫向運動大到乾淨錯過我們，隔天另一團隊卻說橫向運動較小、一百億年內相撞機率超過百分之九十四、合併中位數五十億年。蓋亞新資料還一次挖出二十三顆看不見的安靜黑洞、隔天再添一顆；韋伯在獵戶座星雲發現三顆候選系外衛星繞著自由漂浮天體斯托姆五十八；還有兩顆候選行星可能共用同一條軌道、相隔一百七十五度，靠近時交換內外位置避免相撞。",
     "duration": 435,
     "file": "episodes/2026-12-30-plait-milkomeda-updates.mp3",
     "guid": "science-2026-12-30-plait-milkomeda-updates",
+    "pubDate": "Wed, 30 Dec 2026 19:34:23 +0800",
     "source_url": "https://www.scientificamerican.com/article/is-the-milky-way-andromeda-collision-canceled-not-so-fast/",
     "title": "銀河與仙女座的相撞取消了嗎？先別急：新資料一再翻盤，還挖出一批看不見的黑洞",
-    "writer": "Phil Plait（菲爾·普萊特）",
-    "pubDate": "Wed, 30 Dec 2026 19:34:23 +0800"
+    "writer": "Phil Plait（菲爾·普萊特）"
   },
   {
     "date": "2026-12-29",
@@ -16,10 +27,10 @@
     "duration": 428,
     "file": "episodes/2026-12-29-siegel-juno-ice-gravitational-waves.mp3",
     "guid": "science-2026-12-29-siegel-juno-ice-gravitational-waves",
+    "pubDate": "Tue, 29 Dec 2026 19:44:34 +0800",
     "source_url": "https://bigthink.com/starts-with-a-bang/juno-icy-insights-europa-ganymede",
     "title": "冰殼底下與時空漣漪：朱諾量出木衛二導熱冰層有多厚，重力波目錄又添了一百個事件",
-    "writer": "Ethan Siegel（伊森・席格）",
-    "pubDate": "Tue, 29 Dec 2026 19:44:34 +0800"
+    "writer": "Ethan Siegel（伊森・席格）"
   },
   {
     "date": "2026-12-28",
@@ -27,10 +38,10 @@
     "duration": 462,
     "file": "episodes/2026-12-28-sutter-dark-energy-faster-than-light.mp3",
     "guid": "science-2026-12-28-sutter-dark-energy-faster-than-light",
+    "pubDate": "Mon, 28 Dec 2026 19:42:04 +0800",
     "source_url": "https://phys.org/news/2025-11-dark-energy-cosmology.html",
     "title": "暗能量如何永遠改變了宇宙學：愛因斯坦的「最大錯誤」復活了，宇宙膨脹還比光快",
-    "writer": "Paul Sutter（保羅·薩特）",
-    "pubDate": "Mon, 28 Dec 2026 19:42:04 +0800"
+    "writer": "Paul Sutter（保羅·薩特）"
   },
   {
     "date": "2026-12-27",
@@ -38,10 +49,10 @@
     "duration": 630,
     "file": "episodes/2026-12-27-mack-fast-radio-bursts-antimatter.mp3",
     "guid": "science-2026-12-27-mack-fast-radio-bursts-antimatter",
+    "pubDate": "Sun, 27 Dec 2026 19:46:29 +0800",
     "source_url": "https://www.sciencefocus.com/comment/fast-radio-bursts-mystery",
     "title": "宇宙的鞭炮與反物質：快速電波爆發從哪來，反物質往哪邊掉",
-    "writer": "Katie Mack（凱蒂·麥克）",
-    "pubDate": "Sun, 27 Dec 2026 19:46:29 +0800"
+    "writer": "Katie Mack（凱蒂·麥克）"
   },
   {
     "date": "2026-12-26",
@@ -49,10 +60,10 @@
     "duration": 297,
     "file": "episodes/2026-12-26-plait-cosmic-treble-clef.mp3",
     "guid": "science-2026-12-26-plait-cosmic-treble-clef",
+    "pubDate": "Sat, 26 Dec 2026 19:33:20 +0800",
     "source_url": "https://badastronomy.beehiiv.com/p/new-post-fd971151dd1ec3ed",
     "title": "宇宙的高音譜號：兩個星系團相撞，把黑洞的噴流扭成超過一百萬光年長的漩渦",
-    "writer": "Phil Plait（菲爾·普萊特）",
-    "pubDate": "Sat, 26 Dec 2026 19:33:20 +0800"
+    "writer": "Phil Plait（菲爾·普萊特）"
   },
   {
     "date": "2026-12-25",
@@ -60,10 +71,10 @@
     "duration": 583,
     "file": "episodes/2026-12-25-siegel-dark-matter-evidence-evaporated.mp3",
     "guid": "science-2026-12-25-siegel-dark-matter-evidence-evaporated",
+    "pubDate": "Fri, 25 Dec 2026 19:33:10 +0800",
     "source_url": "https://bigthink.com/starts-with-a-bang/evidence-against-dark-matter-evaporated/",
     "title": "反暗物質的最強證據，剛剛蒸發了：孤立星系的轉速，終究還是掉下來了",
-    "writer": "Ethan Siegel（伊森・席格）",
-    "pubDate": "Fri, 25 Dec 2026 19:33:10 +0800"
+    "writer": "Ethan Siegel（伊森・席格）"
   },
   {
     "date": "2026-12-24",
@@ -71,10 +82,10 @@
     "duration": 497,
     "file": "episodes/2026-12-24-sutter-how-big-can-things-get.mp3",
     "guid": "science-2026-12-24-sutter-how-big-can-things-get",
+    "pubDate": "Thu, 24 Dec 2026 19:35:23 +0800",
     "source_url": "https://cosmoquest.org/x/365daysofastronomy/2026/12/15/dec-15th-is-there-a-limit-to-how-big-things-can-get/",
     "title": "宇宙裡的東西，能長多大？：每一級大小，都是重力跟另一種力量拔河",
-    "writer": "Paul Sutter（保羅·薩特）",
-    "pubDate": "Thu, 24 Dec 2026 19:35:23 +0800"
+    "writer": "Paul Sutter（保羅·薩特）"
   },
   {
     "date": "2026-12-23",
@@ -82,10 +93,10 @@
     "duration": 578,
     "file": "episodes/2026-12-23-mack-starlight-code-first-stars.mp3",
     "guid": "science-2026-12-23-mack-starlight-code-first-stars",
+    "pubDate": "Wed, 23 Dec 2026 19:33:41 +0800",
     "source_url": "https://www.sciencefocus.com/comment/light-galaxies-universe",
     "title": "星光裡的密碼：光譜條碼，讀出第一代恆星的碳化石",
-    "writer": "Katie Mack（凱蒂·麥克）",
-    "pubDate": "Wed, 23 Dec 2026 19:33:41 +0800"
+    "writer": "Katie Mack（凱蒂·麥克）"
   },
   {
     "date": "2026-12-22",
@@ -93,10 +104,10 @@
     "duration": 366,
     "file": "episodes/2026-12-22-plait-solstice-hera.mp3",
     "guid": "science-2026-12-22-plait-solstice-hera",
+    "pubDate": "Tue, 22 Dec 2026 19:34:39 +0800",
     "source_url": "https://badastronomy.beehiiv.com/p/december-solstice-today-and-some-very-cool-asteroid-shots-from-hera",
     "title": "冬至這天，太陽站住了：赫拉又拍到小行星上的日食",
-    "writer": "Phil Plait（菲爾·普萊特）",
-    "pubDate": "Tue, 22 Dec 2026 19:34:39 +0800"
+    "writer": "Phil Plait（菲爾·普萊特）"
   },
   {
     "date": "2026-12-21",
@@ -104,10 +115,10 @@
     "duration": 733,
     "file": "episodes/2026-12-21-siegel-jwst-impossible-light.mp3",
     "guid": "science-2026-12-21-siegel-jwst-impossible-light",
+    "pubDate": "Mon, 21 Dec 2026 19:36:28 +0800",
     "source_url": "https://bigthink.com/starts-with-a-bang/jwst-galaxy-impossible-light/",
     "title": "韋伯找到「不可能」的光：宇宙三億三千萬歲時，霧裡透出了一道光",
-    "writer": "Ethan Siegel",
-    "pubDate": "Mon, 21 Dec 2026 19:36:28 +0800"
+    "writer": "Ethan Siegel"
   },
   {
     "date": "2026-12-20",
@@ -115,10 +126,10 @@
     "duration": 703,
     "file": "episodes/2026-12-20-sutter-sun-stopped.mp3",
     "guid": "science-2026-12-20-sutter-sun-stopped",
+    "pubDate": "Sun, 20 Dec 2026 19:38:26 +0800",
     "source_url": "https://www.pmsutter.com/shows/askaspaceman-archive/2026/07/21/aas-276-what-would-happen-if-the-sunstopped",
     "title": "太陽如果停下來，會發生什麼事？：融合關掉，陽光還能照幾千萬年",
-    "writer": "Paul Sutter（保羅·薩特）",
-    "pubDate": "Sun, 20 Dec 2026 19:38:26 +0800"
+    "writer": "Paul Sutter（保羅·薩特）"
   },
   {
     "date": "2026-12-19",
@@ -126,10 +137,10 @@
     "duration": 384,
     "file": "episodes/2026-12-19-ump-dla-1.mp3",
     "guid": "science-2026-12-19-ump-dla-1",
+    "pubDate": "Sat, 19 Dec 2026 19:28:05 +0800",
     "source_url": "https://www.noirlab.edu/public/news/noirlab2632/",
     "title": "幾乎還沒有星塵的星系：UMP-DLA-1 與第一代恆星的出生現場",
-    "writer": "NOIRLab／MPIA 發布（《自然》論文）",
-    "pubDate": "Sat, 19 Dec 2026 19:28:05 +0800"
+    "writer": "NOIRLab／MPIA 發布（《自然》論文）"
   },
   {
     "date": "2026-12-18",
@@ -137,10 +148,10 @@
     "duration": 625,
     "file": "episodes/2026-12-18-mack-gravitational-ripples-dark-matter.mp3",
     "guid": "science-2026-12-18-mack-gravitational-ripples-dark-matter",
+    "pubDate": "Fri, 18 Dec 2026 19:30:12 +0800",
     "source_url": "https://www.sciencefocus.com/news/gravitational-waves-physics",
     "title": "時空在振動，暗物質畫出了地圖：凱蒂·麥克談用重力看見看不見的宇宙",
-    "writer": "Katie Mack（凱蒂·麥克）",
-    "pubDate": "Fri, 18 Dec 2026 19:30:12 +0800"
+    "writer": "Katie Mack（凱蒂·麥克）"
   },
   {
     "date": "2026-12-17",
@@ -148,10 +159,10 @@
     "duration": 808,
     "file": "episodes/2026-12-17-siegel-supermassive-black-hole-pair.mp3",
     "guid": "science-2026-12-17-siegel-supermassive-black-hole-pair",
+    "pubDate": "Thu, 17 Dec 2026 19:32:38 +0800",
     "source_url": "https://bigthink.com/starts-with-a-bang/3-cosmic-records-supermassive-black-hole-pair/",
     "title": "新發現的超大質量黑洞雙星：三項宇宙紀錄，一項已破、兩項待破",
-    "writer": "Ethan Siegel",
-    "pubDate": "Thu, 17 Dec 2026 19:32:38 +0800"
+    "writer": "Ethan Siegel"
   },
   {
     "date": "2026-12-16",
@@ -159,10 +170,10 @@
     "duration": 347,
     "file": "episodes/2026-12-16-plait-europa-clipper.mp3",
     "guid": "science-2026-12-16-plait-europa-clipper",
+    "pubDate": "Wed, 16 Dec 2026 19:29:41 +0800",
     "source_url": "https://badastronomy.beehiiv.com/p/new-post-98e03bc13d74daa3",
     "title": "去木星的路上，先回頭拍一張地球：歐羅巴快艇的飛掠快照",
-    "writer": "Phil Plait（菲爾·普萊特）",
-    "pubDate": "Wed, 16 Dec 2026 19:29:41 +0800"
+    "writer": "Phil Plait（菲爾·普萊特）"
   },
   {
     "date": "2026-12-15",
@@ -170,10 +181,10 @@
     "duration": 566,
     "file": "episodes/2026-12-15-sutter-cyclic-ekpyrotic.mp3",
     "guid": "science-2026-12-15-sutter-cyclic-ekpyrotic",
+    "pubDate": "Tue, 15 Dec 2026 19:32:22 +0800",
     "source_url": "https://test.universetoday.com/articles/why-cant-the-universe-be-cyclic-part-3-the-ekpyrotic-universe-and-its-bouncing-branes",
     "title": "為什麼宇宙不能循環？下集：兩張膜的碰撞，和普朗克的判決",
-    "writer": "Paul Sutter（保羅·薩特）",
-    "pubDate": "Tue, 15 Dec 2026 19:32:22 +0800"
+    "writer": "Paul Sutter（保羅·薩特）"
   },
   {
     "date": "2026-12-14",
@@ -181,10 +192,10 @@
     "duration": 522,
     "file": "episodes/2026-12-14-mack-dark-energy-neutrinos.mp3",
     "guid": "science-2026-12-14-mack-dark-energy-neutrinos",
+    "pubDate": "Mon, 14 Dec 2026 19:30:34 +0800",
     "source_url": "https://www.sciencefocus.com/comment/dark-energy-strange",
     "title": "暗能量可能正在改變，微中子又來攪局：凱蒂·麥克談宇宙暗面裡的兩個新麻煩",
-    "writer": "Katie Mack（凱蒂·麥克）",
-    "pubDate": "Mon, 14 Dec 2026 19:30:34 +0800"
+    "writer": "Katie Mack（凱蒂·麥克）"
   },
   {
     "date": "2026-12-13",
@@ -192,10 +203,10 @@
     "duration": 818,
     "file": "episodes/2026-12-13-siegel-roman-first-images.mp3",
     "guid": "science-2026-12-13-siegel-roman-first-images",
+    "pubDate": "Sun, 13 Dec 2026 19:31:56 +0800",
     "source_url": "https://bigthink.com/starts-with-a-bang/5-science-lessons-future-hopes-roman-images/",
     "title": "羅曼太空望遠鏡的第一批影像：五個科學啟示，和五個未來的希望",
-    "writer": "Ethan Siegel",
-    "pubDate": "Sun, 13 Dec 2026 19:31:56 +0800"
+    "writer": "Ethan Siegel"
   },
   {
     "date": "2026-12-12",
@@ -203,10 +214,10 @@
     "duration": 580,
     "file": "episodes/2026-12-12-plait-hera-ngc4698.mp3",
     "guid": "science-2026-12-12-plait-hera-ngc4698",
+    "pubDate": "Sat, 12 Dec 2026 19:30:49 +0800",
     "source_url": "https://badastronomy.beehiiv.com/p/new-hera-images-of-the-asteroid-nasa-smacked",
     "title": "被撞扁的小行星，與扭成直角的星系：赫拉的新影像，和 NGC 4698 的怪核球",
-    "writer": "Phil Plait（菲爾·普萊特）",
-    "pubDate": "Sat, 12 Dec 2026 19:30:49 +0800"
+    "writer": "Phil Plait（菲爾·普萊特）"
   },
   {
     "date": "2026-12-11",
@@ -214,10 +225,10 @@
     "duration": 603,
     "file": "episodes/2026-12-11-sutter-infinite-universe.mp3",
     "guid": "science-2026-12-11-sutter-infinite-universe",
+    "pubDate": "Fri, 11 Dec 2026 19:31:41 +0800",
     "source_url": "https://phys.org/news/2025-11-universe-infinite.html",
     "title": "宇宙有多大，又有多老？",
-    "writer": "Paul Sutter（保羅·薩特）",
-    "pubDate": "Fri, 11 Dec 2026 19:31:41 +0800"
+    "writer": "Paul Sutter（保羅·薩特）"
   },
   {
     "date": "2026-12-10",
@@ -225,10 +236,10 @@
     "duration": 528,
     "file": "episodes/2026-12-10-siegel-brown-dwarfs.mp3",
     "guid": "science-2026-12-10-siegel-brown-dwarfs",
+    "pubDate": "Thu, 10 Dec 2026 19:32:54 +0800",
     "source_url": "https://bigthink.com/starts-with-a-bang/line-separating-planets-brown-dwarfs/",
     "title": "蓋亞新數據，給行星與褐矮星的分界線致命一擊",
-    "writer": "Ethan Siegel",
-    "pubDate": "Thu, 10 Dec 2026 19:32:54 +0800"
+    "writer": "Ethan Siegel"
   },
   {
     "date": "2026-12-09",
@@ -236,10 +247,10 @@
     "duration": 560,
     "file": "episodes/2026-12-09-mack-ancient-galaxies-cosmic-jets.mp3",
     "guid": "science-2026-12-09-mack-ancient-galaxies-cosmic-jets",
+    "pubDate": "Wed, 09 Dec 2026 19:34:09 +0800",
     "source_url": "https://www.sciencefocus.com/comment/james-webb-space-telescope-ancient-galaxies",
     "title": "不該存在的古老星系，與宇宙裡的雙面光劍：凱蒂·麥克談韋伯的新觀測",
-    "writer": "Katie Mack（凱蒂·麥克）",
-    "pubDate": "Wed, 09 Dec 2026 19:34:09 +0800"
+    "writer": "Katie Mack（凱蒂·麥克）"
   },
   {
     "date": "2026-12-08",
@@ -247,10 +258,10 @@
     "duration": 640,
     "file": "episodes/2026-12-08-plait-gaia-tianwen2.mp3",
     "guid": "science-2026-12-08-plait-gaia-tianwen2",
+    "pubDate": "Tue, 08 Dec 2026 19:29:42 +0800",
     "source_url": "https://badastronomy.beehiiv.com/p/gaia-s-gold-mine-mapping-nearly-three-billion-stars-and-galaxies",
     "title": "蓋亞的金礦與天問二號：量出近三十億個天體，再摸一顆九層樓高的小行星",
-    "writer": "Phil Plait（菲爾·普萊特）",
-    "pubDate": "Tue, 08 Dec 2026 19:29:42 +0800"
+    "writer": "Phil Plait（菲爾·普萊特）"
   },
   {
     "date": "2026-12-07",
@@ -258,10 +269,10 @@
     "duration": 656,
     "file": "episodes/2026-12-07-sutter-cyclic-universe.mp3",
     "guid": "science-2026-12-07-sutter-cyclic-universe",
+    "pubDate": "Mon, 07 Dec 2026 19:30:08 +0800",
     "source_url": "https://test.universetoday.com/articles/why-cant-the-universe-be-cyclic-part-1-the-lure-of-the-eternal-universe",
     "title": "為什麼宇宙不能循環？永恆宇宙的誘惑與暴脹的尷尬勝利",
-    "writer": "Paul Sutter（保羅·薩特）",
-    "pubDate": "Mon, 07 Dec 2026 19:30:08 +0800"
+    "writer": "Paul Sutter（保羅·薩特）"
   },
   {
     "date": "2026-12-06",
@@ -269,10 +280,10 @@
     "duration": 348,
     "file": "episodes/2026-12-06-startalk-olbers-paradox.mp3",
     "guid": "science-2026-12-06-startalk-olbers-paradox",
+    "pubDate": "Sun, 06 Dec 2026 00:04:06 +0800",
     "source_url": "https://startalkmedia.com/show/olbers-paradox-molecules-spaghettification-tytyk/",
     "title": "為什麼夜空是黑的？奧伯斯悖論",
-    "writer": "Neil deGrasse Tyson（StarTalk 節選）",
-    "pubDate": "Sun, 06 Dec 2026 00:04:06 +0800"
+    "writer": "Neil deGrasse Tyson（StarTalk 節選）"
   },
   {
     "date": "2026-12-05",
@@ -280,10 +291,10 @@
     "duration": 1039,
     "file": "episodes/2026-12-05-siegel-voyager-1.mp3",
     "guid": "science-2026-12-05-siegel-voyager-1",
+    "pubDate": "Sat, 05 Dec 2026 22:47:58 +0800",
     "source_url": "https://bigthink.com/starts-with-a-bang/voyager-1-one-light-day/",
     "title": "航海家一號如何成為第一艘抵達「一光日」之外的太空船",
-    "writer": "Ethan Siegel",
-    "pubDate": "Sat, 05 Dec 2026 22:47:58 +0800"
+    "writer": "Ethan Siegel"
   },
   {
     "date": "2026-12-05",
@@ -291,10 +302,10 @@
     "duration": 825,
     "file": "episodes/2026-12-05-newton-2026-11-06.mp3",
     "guid": "science-2026-12-05-newton-2026-11-06",
+    "pubDate": "Sat, 05 Dec 2026 22:47:58 +0800",
     "source_url": "https://www.platformer.news/thursday-newsletter-7/",
     "title": "AI 反彈需要一個計畫",
-    "writer": "Casey Newton",
-    "pubDate": "Sat, 05 Dec 2026 22:47:58 +0800"
+    "writer": "Casey Newton"
   },
   {
     "date": "2026-12-05",
@@ -302,10 +313,10 @@
     "duration": 1134,
     "file": "episodes/2026-12-05-jones-2026-11-28.mp3",
     "guid": "science-2026-12-05-jones-2026-11-28",
+    "pubDate": "Sat, 05 Dec 2026 22:47:58 +0800",
     "source_url": "https://newsletter.onehealthtweakaweek.com/p/is-sourdough-bread-really-healthier-0dd",
     "title": "酸種麵包真的比全麥麵包更健康嗎？",
-    "writer": "Ben Jones",
-    "pubDate": "Sat, 05 Dec 2026 22:47:58 +0800"
+    "writer": "Ben Jones"
   },
   {
     "date": "2026-12-05",
@@ -313,9 +324,9 @@
     "duration": 451,
     "file": "episodes/2026-12-05-monbiot-2026-11-25.mp3",
     "guid": "science-2026-12-05-monbiot-2026-11-25",
+    "pubDate": "Sat, 05 Dec 2026 22:47:58 +0800",
     "source_url": "https://www.theguardian.com/commentisfree/2026/nov/25/sustainable-fishing-conservation-charities-ecosystems-health",
     "title": "最環保的吃魚方式是什麼？別想了，根本沒有",
-    "writer": "George Monbiot",
-    "pubDate": "Sat, 05 Dec 2026 22:47:58 +0800"
+    "writer": "George Monbiot"
   }
 ]
